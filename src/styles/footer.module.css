@@ -1,0 +1,129 @@
+/* Base footer styles */
+.footer_root {
+  background: linear-gradient(to right, #0D5735 3.3%, #008748 51.9%, #0D5735 99.5%);
+  background-attachment: fixed;
+  color: white;
+  
+  /* Khoảng top lớn để tạo hiệu ứng nền */
+  padding-top: 21vh;
+
+  /* Căn giữa nội dung */
+  display: flex;
+  flex-direction: column;
+  align-items: left; 
+  justify-content: flex-start; 
+  padding-bottom: 10vh;
+  padding-left: 10vw;
+  padding-right: 10vw;
+
+  /* Layout & size */
+  position: relative;
+  width: 100%;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+
+.footer_fullpage {
+  min-height: 100vh;  
+  display: flex;       
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.footer_root.footer_static {
+  min-height: auto;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+.footer_logo {
+  max-width: 60%;
+  height: auto;
+  justify-content: center;
+}
+
+.footer_title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer_company_name {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.footer_text {
+  font-size: 14px;
+  font-weight: 400;
+  /* white-space: nowrap;  */
+  line-height: 1.5;
+}
+
+.footer_link {
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.footer_link:hover {
+  opacity: 0.7;
+}
+
+.footer_bottom_text {
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer_root {
+    padding: 40px 60px;
+    height: 100vh;
+  }
+  .footer_title {
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .footer_company_name {
+    font-size: 12px;
+  }
+  .footer_text {
+  font-size: 10px;
+  line-height: 1.5;
+  }
+  .footer_link {
+  font-size: 10px;
+  }
+  .footer_bottom_text {
+  font-size: 9px;
+  font-style: italic;
+  margin-top: 4px;
+  }
+}
+
+@media (max-width: 640px) {
+.footer_root {
+  height: auto;
+  margin: 0;
+  padding-left: 6vw;
+  padding-right: 6vw;
+}
+
+  .footer_logo {
+    width: 40px; 
+    max-width: 30%;
+    margin-bottom: 5%;
+  }
+  .footer_title {
+    font-size: 12px;
+  }
+
+  .footer_company_name {
+    font-size: 16px;
+  }
+}

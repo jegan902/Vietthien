@@ -1,0 +1,65 @@
+.banner {
+  position: relative;
+  width: 100%;
+  opacity: 1;
+  transition: opacity 1s ease;
+  overflow: hidden;
+}
+
+.aspectRatio {
+  position: relative;
+  width: 100%;
+  padding-top: 20%; /* 5:1 Ratio */
+}
+
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 2;
+}
+
+.titleBox {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 10px 40px;
+  background: #12854F; /* Màu primary của Việt Thiên */
+  min-width: 320px;
+  width: fit-content;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.titleText {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 10px 0;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .aspectRatio {
+    padding-top: 40%; /* 2.5:1 Ratio for mobile */
+  }
+  .titleBox {
+    min-width: 280px;
+    padding: 8px 20px;
+  }
+  .titleText {
+    font-size: 20px;
+  }
+}

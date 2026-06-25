@@ -1,0 +1,142 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5vw;
+}
+
+.newsWrapper {
+  padding: 0 0 0;
+  min-height: calc(100vh - 100px);
+}
+
+.grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.mainCol {
+  flex: 9;
+  min-width: 300px;
+}
+
+.sideCol {
+  flex: 3;
+  min-width: 300px;
+}
+
+@media (max-width: 991px) {
+  .mainCol, .sideCol {
+    flex: 1 1 100%;
+  }
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+}
+
+.titleWrapper {
+  margin: 10px 0 5px;
+}
+
+.title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: #111;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.metaAuthor {
+  font-weight: 500;
+  color: #333;
+}
+
+.metaDivider {
+  color: #ccc;
+}
+
+.content {
+  line-height: 1.6;
+  color: #1a1a1a;
+  font-size: 17px;
+  text-align: left;
+}
+
+.content :global(h1), 
+.content :global(h2), 
+.content :global(h3) {
+  font-family: 'Montserrat', sans-serif;
+  margin: 1.5em 0 0.5em;
+  line-height: 1.3;
+}
+
+.content :global(p) {
+  margin-bottom: 1em;
+}
+
+.content :global(img) {
+  width: 100% !important;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 30px 0;
+  display: block;
+}
+
+.notFoundContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.notFoundTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Skeleton loader */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeletonTitle {
+  height: 40px;
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.skeletonMeta {
+  height: 20px;
+  width: 40%;
+  margin-bottom: 30px;
+}
+
+.skeletonText {
+  height: 16px;
+  width: 100%;
+  margin-bottom: 10px;
+}

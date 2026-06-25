@@ -1,0 +1,127 @@
+@import "./webview.css";
+
+:root {
+  --color-primary: #008748;
+  --color-primaryDark: #0D5735;
+  --color-success: #008748;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  height: auto;
+  font-family: "Montserrat", sans-serif;
+  background: url("/images/background.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #000;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/* Selection */
+::selection {
+  background: #daebe4;
+  color: #000;
+}
+
+/* Utility classes */
+.reveal {
+  position: relative;
+  opacity: 0;
+  transform: translateY(150px);
+  transition: 1s all ease;
+}
+
+.reveal.active {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.activeOpacity {
+  opacity: 1;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+  background: transparent;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #12854f;
+  border-radius: 999px;
+  border: none;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0f6c3f;
+}
+
+/* ❌ TẮT HOÀN TOÀN MŨI TÊN */
+::-webkit-scrollbar-button,
+::-webkit-scrollbar-button:single-button,
+::-webkit-scrollbar-button:vertical:increment,
+::-webkit-scrollbar-button:vertical:decrement {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* ❌ TẮT GÓC GIAO 2 SCROLL */
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #12854f transparent;
+}

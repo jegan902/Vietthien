@@ -1,0 +1,102 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  width: 100vw;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.grid {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.col3 {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.col6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+@media (max-width: 991px) {
+  .col3,
+  .col6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+.navContainer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  z-index: 20;
+}
+
+.navButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 28px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.mobileLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+  padding: 0 4vw;
+}
+
+.description {
+  color: #666;
+  line-height: 1.7;
+}
+
+.mainImageWrapper {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
+.mainImage {
+  object-fit: contain;
+  z-index: 3;
+  margin-inline: auto;
+  transition: transform 0.5s ease;
+}
+
+.circleDeco {
+  position: absolute;
+  top: 50%;
+  border-radius: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.vectorDeco {
+  position: absolute;
+  pointer-events: none;
+  object-fit: contain;
+  transition: opacity 0.5s ease-out;
+}

@@ -1,0 +1,15 @@
+.wrapper {
+  transition: 0.3s;
+}
+
+.title {
+  margin: 0;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 992px) {
+  .wrapper {
+    margin: 30px 15px !important;
+  }
+}

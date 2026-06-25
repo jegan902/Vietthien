@@ -1,0 +1,194 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 5vw;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  position: relative;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.col {
+  flex: 1 1 45%;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 991px) {
+  .col {
+    flex: 0 0 100%;
+  }
+}
+
+.dividerLine {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  bottom: 5%;
+  width: 1px;
+  background-color: #ddd;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 768px) {
+  .dividerLine {
+    display: none;
+  }
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.headerTitle {
+  font-family: 'Montserrat', sans-serif;
+  color: #008748;
+  margin-bottom: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: 20px;
+  text-align: center;
+}
+
+.headerDesc {
+  font-size: 12px;
+  color: #666;
+  max-width: 400px;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* Logo Grid / Carousel Styles */
+.carouselContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carouselViewport {
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.logoGridContainer {
+  /* border: 1px solid #e2e2e2; */
+  padding: 40px;
+  /* background-color: rgba(255, 255, 255, 0.4); */
+  border-radius: 4px;
+  position: relative;
+}
+
+.carouselTrack {
+  display: flex;
+  user-select: none;
+  cursor: grab;
+}
+
+.carouselTrack:active {
+  cursor: grabbing;
+}
+
+.certificateBox {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.certificateBox:hover {
+  transform: translateY(-5px);
+}
+
+/* Parallax Section Styles */
+.parallaxSection {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  padding: 100px 0;
+  background-color: #fafafa;
+}
+
+.parallaxBlock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.parallaxReverse {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 900px) {
+  .parallaxBlock {
+    flex-direction: column;
+  }
+}
+
+.imageFrame {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  flex: 1 1 45%;
+}
+
+.parallaxImg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 100vh;
+  min-height: 120%;
+  object-fit: cover;
+  transform: translate3d(-50%, -50%, 0);
+  will-change: transform;
+}
+
+.textBlock {
+  flex: 1 1 45%;
+  padding: 40px;
+}
+
+@media (max-width: 900px) {
+  .textBlock {
+    padding: 24px 16px;
+    text-align: center;
+  }
+}
+
+.textTitle {
+  font-family: 'Montserrat', sans-serif;
+  color: #0A6438;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.textContent {
+  color: #444;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.textContent p {
+  margin-bottom: 12px;
+}

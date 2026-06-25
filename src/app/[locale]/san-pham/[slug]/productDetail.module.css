@@ -1,0 +1,213 @@
+.wrapper {
+  padding-top: 140px;
+  padding-bottom: 100px;
+  background: url('/images/background.png') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.breadcrumbWrap {
+  margin-bottom: 24px;
+  font-size: 0.8rem;
+  color: #888;
+  letter-spacing: 0.3px;
+}
+
+.breadcrumbWrap a {
+  color: #888;
+  transition: color 0.2s;
+}
+
+.breadcrumbWrap a:hover {
+  color: #0D5735;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+  align-items: start;
+}
+
+.galleryCol {
+  min-width: 0;
+}
+
+.thumbCol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 60px;
+  flex-shrink: 0;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 5px; /* Fine-tune to match gallery top */
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0D5735;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sectionTitle::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, rgba(13, 87, 53, 0.2), transparent);
+}
+
+.miniRelated {
+  margin-top: -6px;
+  padding-top: 10px;
+  border-top: 1px solid #f0eee8;
+}
+
+.miniRelatedTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0D5735;
+  margin-bottom: 16px;
+}
+
+.miniRelatedGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.thumbBtn {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #eee;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.accordionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+
+.accordionItem {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid #68866f;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.accordionItem:hover {
+  border-color: #0D5735;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.accordionHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 21px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordionTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0D5735;
+  letter-spacing: 0.3px;
+}
+
+.accordionIcon {
+  font-size: 1.4rem;
+  color: #0D5735;
+  font-weight: 200;
+}
+
+.accordionContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0;
+}
+
+.isOpen .accordionContent {
+  max-height: 2000px; /* Large enough to fit content */
+  opacity: 1;
+}
+
+.isOpen {
+  background: #fff;
+  border-color: #0D5735;
+}
+
+.accordionInner {
+  padding: 0 30px 30px;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 0;
+  padding-top: 20px;
+}
+
+.descriptionContent {
+  color: #333;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  padding-right: 10px;
+}
+
+.descriptionContent p {
+  margin-bottom: 1rem;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1023px) {
+  .mainGrid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .relatedGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .wrapper {
+    padding-top: 100px;
+  }
+  
+  .descriptionSection {
+    padding: 24px;
+  }
+  
+  .relatedGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}

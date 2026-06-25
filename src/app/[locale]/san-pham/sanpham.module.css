@@ -1,0 +1,253 @@
+/* ═══ WRAPPER ═══ */
+.wrapper {
+  background-image: url("/images/background.png");
+  background-size: 500px;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* ═══ HERO ═══ */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroBg {
+  background: linear-gradient(90deg, #0D5735 3.3%, #008748 51.9%, #0D5735 99.5%);
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: visible;
+  padding: 40px 20px 80px;
+}
+
+.heroMainContent {
+  text-align: center;
+  color: #fff;
+  z-index: 10;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 60px;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.heroSubtitle {
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+  color: #fff;
+  opacity: 0.95;
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+
+.heroDesc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.heroDesc p {
+  margin: 0;
+}
+
+.sideDecoLeft {
+  position: absolute;
+  left: 20px;
+  top: 60%;
+  transform: translateY(-50%);
+  opacity: 0.8;
+  z-index: 5;
+}
+
+.sideDecoRight {
+  position: absolute;
+  right: 20px;
+  top: 60%;
+  transform: translateY(-50%);
+  opacity: 0.8;
+  z-index: 5;
+}
+
+.decoImg {
+  object-fit: contain;
+}
+
+.heroDeco {
+  position: absolute;
+  bottom: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: center;
+}
+
+.heroImg {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3));
+}
+
+.heroBottomSpacer {
+  height: 180px;
+}
+
+/* ═══ LISTING HEADER ═══ */
+.listingHeader {
+  text-align: center;
+  padding: 0px 20px 90px;
+  z-index: 5;
+  position: relative;
+}
+
+.listingTitle {
+  font-size: 45px;
+  font-weight: 1000;
+  color: #0D5735;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.listingSubtitle {
+  font-size: 1rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+/* ═══ LAYOUT ═══ */
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 30px;
+  padding: 0px 50px 100px;
+  align-items: start;
+}
+
+
+.sidebarCol {
+  position: sticky;
+  top: 160px;
+  margin-top: 2px;
+}
+
+.mainCol {
+  min-width: 0;
+}
+
+/* ═══ TOOLBAR ═══ */
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.count {
+  font-size: 0.8rem;
+  color: #999;
+  font-weight: 500;
+}
+
+/* ═══ GRID ═══ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gridItem {
+  min-width: 0;
+}
+
+/* ═══ EMPTY ═══ */
+.empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 12px;
+}
+
+.empty p {
+  font-size: 0.9rem;
+  color: #999;
+  margin: 0;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 1279px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 30px 0 60px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .heroBg {
+    min-height: 180px;
+  }
+
+  .heroDeco {
+    margin-bottom: -30px;
+  }
+
+  .heroImg {
+    width: 300px;
+    height: auto;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 479px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}

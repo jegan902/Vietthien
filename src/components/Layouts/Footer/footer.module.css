@@ -1,0 +1,155 @@
+/* Base footer styles */
+.footer_root {
+  background: linear-gradient(to right, #0D5735 3.3%, #008748 51.9%, #0D5735 99.5%);
+  background-attachment: fixed;
+  color: white;
+  padding: 40px 5vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  width: 100%;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+.footer_fullpage {
+  min-height: 100vh;
+  padding-top: 8vh;
+  padding-bottom: 8vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.footer_root.footer_static {
+  min-height: auto;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+.footer_logo {
+  width: 180px;
+  max-width: 85%;
+  height: auto;
+  /* margin-top: 50px; */
+}
+
+.footer_title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer_company_name {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  /* margin-top: 50px; */
+  margin-bottom: 12px;
+}
+
+.footer_text {
+  font-size: 11px;
+  font-weight: 400;
+  /* white-space: nowrap;  */
+  line-height: 1.5;
+}
+
+.footer_link {
+  font-size: 11px;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.footer_link:hover {
+  opacity: 0.7;
+}
+
+.footer_bottom_text {
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer_root {
+    padding: 40px 60px;
+    height: 100vh;
+  }
+
+  .footer_title {
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .footer_company_name {
+    font-size: 12px;
+  }
+
+  .footer_text {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .footer_link {
+    font-size: 10px;
+  }
+
+  .footer_bottom_text {
+    font-size: 9px;
+    font-style: italic;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer_root {
+    height: auto;
+    margin: 0;
+    padding-left: 6vw;
+    padding-right: 6vw;
+  }
+
+  .footer_logo {
+    width: 100px;
+    max-width: 60%;
+    margin: 10px 0 20px 0;
+    display: block;
+  }
+
+  .footer_title {
+    font-size: 14px;
+    text-align: left;
+    margin-top: 25px;
+    font-weight: 700;
+  }
+
+  .footer_company_name {
+    font-size: 16px;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: 700;
+  }
+
+  .footer_text {
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .footer_link {
+    font-size: 12px;
+    text-align: left;
+    display: block;
+    margin: 5px 0;
+  }
+
+  .footer_bottom_text {
+    font-size: 7px;
+    font-style: italic;
+    margin-top: 1.5px;
+  }
+}

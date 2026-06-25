@@ -1,0 +1,232 @@
+.section {
+  position: relative;
+  width: 100%;
+  min-height: 95vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  /* Push content up */
+  align-items: center;
+  overflow: hidden;
+  padding: 120px 0;
+  background-image: url("/images/background.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Decorations */
+.decoLeft,
+.decoRight,
+.mainDeco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  /* Move behind the text/content */
+  pointer-events: none;
+  transition: all 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+
+/* Trigger all 3 when hovering the section */
+.section:hover .decoLeft,
+.section:hover .decoRight,
+.section:hover .mainDeco {
+  transform: scale(1.08) translateY(-10px);
+  filter: brightness(1.05);
+}
+
+
+
+
+.decoLeft {
+  top: 20%;
+  left: -100px;
+  width: 320px;
+  height: auto;
+}
+
+.mainDeco {
+  bottom: 45px;
+  right: 8%;
+  width: 300px;
+  height: auto;
+  z-index: 5;
+}
+
+
+.decoImg,
+.mainDecoImg {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 60px;
+  position: relative;
+  z-index: 10;
+}
+
+.headerNav {
+  position: absolute;
+  top: 20px;
+  /* Align with title's top area */
+  right: 60px;
+  display: flex;
+  z-index: 30;
+  /* Higher than decorations (15) */
+}
+
+
+.navButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.navBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #b5b5b5;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #888;
+  transition: all 0.3s ease;
+}
+
+.navBtn:hover {
+  background: rgba(255, 255, 255, 0.4);
+  color: #2d5a27;
+  border-color: #2d5a27;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.mainTitle {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #0c5c05;
+  margin: 0;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  line-height: 1.1;
+}
+
+.titleLine {
+  font-weight: 200;
+  color: #1b3d2f;
+  opacity: 0.5;
+  font-size: 5rem;
+  margin-bottom: 10px;
+}
+
+.sliderContent {
+  width: 100%;
+  min-height: 400px;
+  animation: fadeIn 0.8s ease-out forwards;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.subTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1b3d2f;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.description {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #333;
+  max-width: 800px;
+  /* text-align: center; */
+  margin: 0 auto;
+}
+
+.decoRight {
+  top: 22%;
+  right: -56px;
+  width: 330px;
+  height: auto;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 130px 0 60px 0 !important;
+  }
+
+  .decoLeft,
+  .decoRight {
+    display: none !important;
+  }
+
+  .mainDeco {
+    position: relative !important;
+    bottom: auto !important;
+    right: auto !important;
+    margin: 40px auto 0 auto !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    z-index: 5 !important;
+    order: 2 !important;
+  }
+
+  .container {
+    padding: 0 20px !important;
+    order: 1 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .headerNav {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    margin: 15px auto 10px auto !important;
+    justify-content: center !important;
+    width: 100% !important;
+  }
+
+  .sliderContent {
+    min-height: auto !important;
+  }
+
+  .mainTitle {
+    font-size: 2rem !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 120px 0 40px 0 !important;
+  }
+
+  .mainTitle {
+    font-size: 1.8rem !important;
+  }
+}

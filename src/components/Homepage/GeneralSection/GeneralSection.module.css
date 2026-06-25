@@ -1,0 +1,231 @@
+.section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 40px;
+  position: relative;
+  z-index: 1;
+  background-image: url("/images/background.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 100px;
+  gap: 10px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.textBlock {
+  flex: 0 0 55%;
+  max-width: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  align-items: flex-start;
+  z-index: 2;
+  padding-left: 30px;
+}
+
+.headerGroup {
+  margin-bottom: 20px;
+  width: 100%;
+  position: relative;
+}
+
+.headerGroup::after {
+  content: "";
+  display: block;
+  width: 300px;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+}
+
+.line2 {
+  color: #3e8d6e;
+  font-size: clamp(18px, 2vw, 28px);
+  font-weight: 500;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.line1 {
+  color: #1a4d33;
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 800;
+  margin: 5px 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.line3 {
+  color: #3e8d6e;
+  font-size: clamp(18px, 2vw, 32px);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.overlayImagesGroup {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.overlayImage {
+  object-fit: contain;
+  height: 60px !important;
+  width: auto !important;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.cta {
+  margin-top: 40px;
+  background-color: #3e8d6e !important;
+  color: #fff !important;
+  padding: 10px 25px !important;
+  border-radius: 30px !important;
+  font-size: 14px !important;
+  box-shadow: 0 8px 20px rgba(62, 141, 110, 0.3) !important;
+}
+
+/* IMAGE BLOCK */
+.imageBlock {
+  flex: 0 0 45%;
+  max-width: 45%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageInner {
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  /* MẶT NẠ NGHỆ THUẬT - Painterly Mask */
+  mask-image: radial-gradient(ellipse at center,
+      black 40%,
+      rgba(0, 0, 0, 0.8) 60%,
+      transparent 90%);
+  -webkit-mask-image: radial-gradient(ellipse at center,
+      black 40%,
+      rgba(0, 0, 0, 0.8) 60%,
+      transparent 90%);
+  overflow: hidden;
+}
+
+.mainImage {
+  object-fit: contain;
+}
+
+/* SLIDER BUTTONS */
+.sliderControls {
+  position: absolute;
+  top: -60px;
+  right: 20px;
+  display: flex;
+  gap: 15px;
+  z-index: 10;
+}
+
+.sliderControls button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #3e8d6e;
+  background: rgba(255, 255, 255, 0.5);
+  color: #3e8d6e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.sliderControls button:hover {
+  background: #3e8d6e;
+  color: #fff;
+}
+
+/* ================ tablet (≤1024px) ================= */
+@media (max-width: 1024px) {
+  .section {
+    height: auto;
+    min-height: 80vh;
+    padding: 80px 4vw;
+  }
+
+  .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 60px;
+  }
+
+  .textBlock {
+    max-width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .headerGroup::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .imageBlock {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .sliderControls {
+    top: -40px;
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+
+/* ================ mobile (640px) ================= */
+@media (max-width: 640px) {
+  .overlayImagesGroup {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .overlayImage {
+    height: 60px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding-top: 40px !important;
+  }
+
+  .container {
+    margin-top: 10px !important;
+  }
+
+  .overlayImage {
+    height: 45px !important;
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "vietthien",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "set NODE_OPTIONS=--inspect && next dev -p 3000",
+    "dev:https": "npx local-ssl-proxy --key localhost-key.pem --cert localhost.pem  --source 301 --target 300",
+    "_build": "next build",
+    "build": "npm-run-all install _build create-sitemap",
+    "create-sitemap": "next-sitemap",
+    "start": "next start -p 309",
+    "lint": "next lint",
+    "install": "yarn install --ignore-scripts",
+    "analyze": "cross-env ANALYZE=true next build",
+    "analyze:server": "cross-env BUNDLE_ANALYZE=server next build",
+    "analyze:browser": "cross-env BUNDLE_ANALYZE=browser next build"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@tanstack/query-sync-storage-persister": "^5.90.14",
+    "@tanstack/react-query": "^5.90.12",
+    "@tanstack/react-query-persist-client": "^5.90.14",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.23.26",
+    "html-react-parser": "^5.2.11",
+    "lenis": "^1.3.18",
+    "lucide-react": "^0.555.0",
+    "next": "14.2.5",
+    "next-seo": "5.5.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hook-form": "^7.68.0",
+    "react-toastify": "^11.0.5",
+    "react-transition-group": "^4.4.5",
+    "redaxios": "^0.5.1",
+    "swiper": "^12.0.3",
+    "tailwind-merge": "^3.4.0",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "^16.1.0",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/react-transition-group": "^4.4.12",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
